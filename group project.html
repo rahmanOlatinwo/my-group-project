@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Group 5 Project(Olatinwo Abdulrahman Kolawole)</title>
+</head>
+
+
+<body>
+
+
+<header>
+    <h1>GROUP 5 PROJECT(Olatinwo Abdulrahman Kolawole)</h1>
+</header>
+
+
+<!-- Navigation links -->
+<nav>
+    <a href="#audio-video">Audio & Video</a>
+    <a href="#linking">Internal Linking</a>
+    <a href="#tables">Tables</a>
+    <a href="#forms">Forms</a>
+    <a href="#semantic">Semantic Tags</a>
+    <a href="#entities">HTML Entities</a>
+</nav>
+
+
+<!-- TOPIC 1: AUDIO AND VIDEO ELEMENTS -->
+<section id="audio-video">
+    <h2>1. Audio and Video Elements</h2>
+
+
+    <p>
+        HTML provides audio and video elements that allow
+        users to play sound and watch videos directly on a
+        webpage without needing external software.
+    </p>
+
+
+    <h3>Audio Element</h3>
+    <p>
+        The audio tag is used to add sound files to a webpage.
+        The controls attribute provides play, pause and volume
+        controls.
+    </p>
+
+
+    <audio controls>
+        <source src="cruelsantino.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+
+    <h3>Video Element</h3>
+    <p>
+        The video tag is used to display video files on a
+        webpage. It supports controls, width, height and
+        other attributes.
+    </p>
+
+
+    <video width="320" height="240" controls>
+        <source src="ladderrun.mp4" type="video/mp4">
+        Your browser does not support the video element.
+    </video>
+</section>
+
+
+<hr>
+
+
+<!-- TOPIC 2: INTERNAL LINKING -->
+<section id="linking">
+    <h2>2. Internal Linking</h2>
+
+
+    <p>
+        Internal linking is the process of connecting
+        different sections or pages within the same website.
+        It makes navigation easier for users.
+    </p>
+
+
+    <p>
+        The anchor tag (a) is used with the href attribute
+        to create links.
+    </p>
+   
+    <h3>Examples of Internal Links</h3>
+
+
+    <ul>
+        <li><a href="#audio-video">Go to Audio and Video</a></li>
+        <li><a href="#tables">Go to Tables</a></li>
+        <li><a href="#forms">Go to Forms</a></li>
+        <li><a href="#semantic">Go to Semantic Tags</a></li>
+        <li><a href="#entities">Go to HTML Entities</a></li>
+    </ul>
+</section>
+
+
+<hr>
+
+
+<!-- TOPIC 3: HTML TABLES -->
+<section id="tables">
+    <h2>3. HTML Tables</h2>
+
+
+    <p>
+        HTML tables are used to arrange information into
+        rows and columns.
+    </p>
+
+
+    <p>
+        Common table tags include:
+        table, tr, th and td.
+    </p>
+
+
+    <h3>Group Members' Information</h3>
+
+
+    <table>
+        <tr>
+            <th>S/N</th>
+            <th>Name</th>
+            <th>Matric Number</th>
+            <th>Department</th>
+        </tr>
+
+
+        <tr>
+            <td>1</td>
+            <td>Olorunso Samuel</td>
+            <td>26/0353</td>
+            <td>Software Engineering</td>
+        </tr>
+
+
+        <tr>
+            <td>2</td>
+            <td>Olajide Ibrahim</td>
+            <td>26/0262</td>
+            <td>Software Engineering</td>
+        </tr>
+
+
+        <tr>
+            <td>3</td>
+            <td>Olatinwo Abdulrahman</td>
+            <td>26/0031</td>
+            <td>Software Engineering</td>
+        </tr>
+
+
+        <tr>
+            <td>4</td>
+            <td>Olonade Anthony</td>
+            <td>26/1244</td>
+            <td>Software Engineering</td>
+        </tr>
+        <tr>
+            <td>5</td>
+            <td>Olayinka Promise</td>
+            <td>26/0880</td>
+            <td>Software Engineering</td>
+        </tr>
+
+
+        <tr>
+            <td>6</td>
+            <td>Oloruntoba Wale</td>
+            <td>26/0636</td>
+            <td>Software Engineering</td>
+        </tr>
+
+
+        <tr>
+            <td>7</td>
+            <td>Olarewanju Emmanuel</td>
+            <td>26/0229</td>
+            <td>Software Engineering</td>
+        </tr>      
+       
+        <tr>
+            <td>8</td>
+            <td>Olatunji Enoch</td>
+            <td>26/2054</td>
+            <td>Software Engineering</td>
+        </tr>      
+       
+        <tr>
+            <td>9</td>
+            <td>Olatunji Toluwanimi</td>
+            <td>26/0536</td>
+            <td>Software Engineering</td>
+        </tr>
+    </table>
+</section>
+
+
+<hr>
+
+
+<!-- TOPIC 4: HTML FORMS -->
+<section id="forms">
+    <h2>4. HTML Forms</h2>
+
+
+    <p>
+        HTML forms are used to collect information from
+        website visitors. They allow users to enter data,
+        select options and submit information.
+    </p>
+
+
+    <form>
+        <!-- Text input -->
+        <label>Full Name:</label><br>
+        <input type="text" placeholder="Enter your name">
+        <br><br>
+
+
+        <!-- Email input -->
+        <label>Email Address:</label><br>
+        <input type="email" placeholder="Enter your email">
+        <br><br>
+
+
+        <!-- Password input -->
+        <label>Password:</label><br>
+        <input type="password" placeholder="Enter password">
+        <br><br>
+
+
+        <!-- Radio buttons -->
+        <label>Gender:</label><br>
+        <input type="radio" name="gender" value="male"> Male
+        <input type="radio" name="gender" value="female"> Female
+        <br><br>
+
+
+        <!-- Checkbox -->
+        <label>Choose your interests:</label><br>
+        <input type="checkbox" name="interest" value="coding">
+        Coding
+
+
+        <input type="checkbox" name="interest" value="design">
+        Design
+        <br><br>
+
+
+        <!-- Dropdown list -->
+        <label>Select Department:</label><br>
+        <select name="department">
+            <option value="">Choose Department</option>
+            <option>Software Engineering</option>
+            <option>Computer Science</option>
+            <option>Cyber Security</option>
+            <option>Information Technology</option>
+        </select>
+        <br><br>
+
+
+        <!-- Text area -->
+        <label>Message:</label><br>
+        <textarea rows="4" placeholder="Enter your message"></textarea>
+        <br><br>
+
+
+        <!-- Submit and reset buttons -->
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+    </form>
+</section>
+
+
+<hr>
+
+
+<!-- TOPIC 5: HTML SEMANTIC TAGS -->
+<section id="semantic">
+    <h2>5. HTML Semantic Tags</h2>
+
+
+    <p>
+        Semantic tags are HTML elements that clearly describe
+        the meaning and purpose of their content to browsers
+        and developers.
+    </p>
+
+
+    <p>Examples of semantic tags include:</p>
+
+
+    <article>
+        <h3>Article Tag</h3>
+        <p>
+            The article tag represents independent content
+            such as a news article or blog post.
+        </p>
+    </article>
+
+
+    <article>
+        <h3>Section Tag</h3>
+        <p>
+            The section tag groups related content together
+            under a common heading.
+        </p>
+    </article>
+
+
+    <article>
+        <h3>Aside Tag</h3>
+        <p>
+            The aside tag represents additional information
+            related to the main content.
+        </p>
+    </article>
+
+
+    <p>
+        Other semantic tags include header, footer, nav,
+        main, figure and figcaption.
+    </p>
+</section>
+
+
+<hr>
+
+
+<!-- TOPIC 6: HTML ENTITIES -->
+<section id="entities">
+    <h2>6. HTML Entities</h2>
+
+
+    <p>
+        HTML entities are special codes used to display
+        reserved characters and symbols that may not be
+        easily typed directly in HTML.
+    </p>
+
+
+    <h3>Examples of HTML Entities</h3>
+
+
+    <ul>
+        <li>Less than: &lt;</li>
+        <li>Greater than: &gt;</li>
+        <li>Ampersand: &amp;</li>
+        <li>Copyright: &copy;</li>
+        <li>Registered trademark: &reg;</li>
+        <li>Trademark: &trade;</li>
+        <li>Non-breaking space: Hello&nbsp;World</li>
+        <li>Euro sign: &euro;</li>
+        <li>Degree symbol: &deg;</li>
+    </ul>
+
+
+    <p>
+        For example, &lt;p&gt; is used to display
+        the opening paragraph tag as text instead of
+        interpreting it as HTML.
+    </p>
+</section>
+
+
+<hr>
+
+
+<footer>
+    <p>&copy; 2026 Group 5 Project. All Rights Reserved.</p>
+    <p>Department of Software Engineering</p>
+</footer>
+</body>
+
+
+<!-- <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 20px;
+        }
+
+
+        header, footer {
+            background-color: #183153;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+
+        nav {
+            background-color: #ddd;
+            padding: 12px;
+            text-align: center;
+        }
+
+
+        nav a {
+            margin: 10px;
+            text-decoration: none;
+            color: #183153;
+            font-weight: bold;
+        }
+
+
+        section, article {
+            background-color: white;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 5px;
+        }
+
+
+        h2 {
+            color: #183153;
+        }
+
+
+        table {
+            width: 100%;
+           
+        }
+
+
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+            text-align: left;
+        }
+
+
+        th {
+            background-color: #183153;
+            color: white;
+        }
+
+
+        input, select, textarea {
+            padding: 8px;
+            margin: 5px 0;
+            width: 90%;
+        }
+
+
+        button {
+            background-color: #183153;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+        }
+    </style> -->
+</html>
